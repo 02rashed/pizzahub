@@ -15,10 +15,8 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 w-full border-b border-gray-200 bg-white/90 backdrop-blur-md">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         
-        {/* LEFT: Pizza Logo & Tagline */}
         <div className="flex items-center">
           <Link href="/" className="group flex items-center gap-3">
-            {/* Logo Image */}
             <div className="relative h-12 w-12 shrink-0 overflow-hidden transition-transform duration-200 group-hover:scale-105">
               <img
                 src="https://png.pngtree.com/png-vector/20250701/ourlarge/pngtree-pizza-logo-transparent-image-free-for-online-download-png-image_16593606.webp"
@@ -27,7 +25,6 @@ export default function Navbar() {
               />
             </div>
 
-            {/* Brand Name & Punchy Tagline */}
             <div className="flex flex-col">
               <span className="text-lg rounded font-extrabold leading-none tracking-tight text-gray-900">
                 PizzaHub
@@ -39,7 +36,6 @@ export default function Navbar() {
           </Link>
         </div>
 
-        {/* MIDDLE: Navigation Links (Desktop) */}
         <div className="hidden md:flex md:items-center md:gap-8">
           <Link
             href="/"
@@ -61,9 +57,18 @@ export default function Navbar() {
           >
             Browse Menu
           </Link>
+          <Link
+            href="/dashboard"
+            className={`text-sm font-medium transition-colors ${
+              isActive('/dashboard')
+                ? 'font-semibold text-orange-600'
+                : 'text-gray-600 hover:text-gray-900'
+            }`}
+          >
+            Dashboard
+          </Link>
         </div>
 
-        {/* RIGHT: Auth Buttons (Desktop) */}
         <div className="hidden md:flex md:items-center md:gap-4">
           <Link
             href="/signin"
@@ -79,7 +84,6 @@ export default function Navbar() {
           </Link>
         </div>
 
-        {/* MOBILE: Hamburger Toggle Button */}
         <div className="flex md:hidden">
           <button
             type="button"
@@ -101,7 +105,6 @@ export default function Navbar() {
         </div>
       </nav>
 
-      {/* MOBILE: Dropdown Menu */}
       {isMobileMenuOpen && (
         <div className="border-t border-gray-200 bg-white px-4 pb-4 pt-2 md:hidden">
           <div className="space-y-1">
@@ -126,6 +129,17 @@ export default function Navbar() {
               }`}
             >
               Browse Menu
+            </Link>
+            <Link
+              href="/dashboard"
+              onClick={() => setIsMobileMenuOpen(false)}
+              className={`block rounded-md px-3 py-2 text-base font-medium ${
+                isActive('/dashboard')
+                  ? 'bg-orange-50 text-orange-600'
+                  : 'text-gray-700 hover:bg-gray-50 hover:text-gray-900'
+              }`}
+            >
+              Dashboard
             </Link>
           </div>
 

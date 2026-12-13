@@ -27,7 +27,6 @@ export default function SignInPage() {
     setIsLoading(true);
 
     try {
-      // Replace this block with your actual authentication logic (e.g., NextAuth, Firebase, custom API)
       await new Promise((resolve) => setTimeout(resolve, 1000));
       console.log('Signing in with:', formData);
     } catch (err) {
@@ -41,7 +40,6 @@ export default function SignInPage() {
     <div className="flex min-h-[calc(100vh-4rem)] items-center justify-center bg-stone-50 px-4 py-12 sm:px-6 lg:px-8">
       <div className="w-full max-w-md space-y-8 rounded-2xl border border-gray-200 bg-white p-8 shadow-sm sm:p-10">
         
-        {/* Header & Logo */}
         <div className="flex flex-col items-center text-center">
           <Link href="/" className="group flex items-center gap-2.5">
             <img
@@ -61,16 +59,13 @@ export default function SignInPage() {
           </p>
         </div>
 
-        {/* Error Alert */}
         {error && (
           <div className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
             {error}
           </div>
         )}
 
-        {/* Sign In Form */}
         <form onSubmit={handleSubmit} className="mt-8 space-y-5">
-          {/* Email Field */}
           <div>
             <label
               htmlFor="email"
@@ -91,7 +86,6 @@ export default function SignInPage() {
             />
           </div>
 
-          {/* Password Field */}
           <div>
             <div className="flex items-center justify-between">
               <label
@@ -129,7 +123,6 @@ export default function SignInPage() {
             </div>
           </div>
 
-          {/* Remember Me */}
           <div className="flex items-center">
             <input
               id="rememberMe"
@@ -147,7 +140,6 @@ export default function SignInPage() {
             </label>
           </div>
 
-          {/* Submit Button */}
           <button
             type="submit"
             disabled={isLoading}
@@ -157,7 +149,6 @@ export default function SignInPage() {
           </button>
         </form>
 
-        {/* Divider */}
         <div className="relative my-6">
           <div className="absolute inset-0 flex items-center">
             <div className="w-full border-t border-gray-200" />
@@ -167,7 +158,6 @@ export default function SignInPage() {
           </div>
         </div>
 
-        {/* Social Login (Google) */}
         <button
           type="button"
           onClick={() => console.log('Google sign in clicked')}
@@ -194,7 +184,6 @@ export default function SignInPage() {
           Sign in with Google
         </button>
 
-        {/* Sign Up Link */}
         <p className="mt-6 text-center text-sm text-gray-500">
           Don&apos;t have an account?{' '}
           <Link

@@ -9,7 +9,6 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="flex justify-between">
           
-          {/* COLUMN 1: Brand Logo & Tagline */}
           <div className="flex flex-col items-start">
             <Link href="/" className="group flex items-center gap-3">
               <div className="relative h-12 w-12 shrink-0 overflow-hidden transition-transform duration-200 group-hover:scale-105">
@@ -48,7 +47,6 @@ export default function Footer() {
 
         </div>
 
-        {/* BOTTOM BAR: Copyright */}
         <div className="mt-10 border-t border-gray-200 pt-6 text-center text-xs text-gray-500 sm:flex sm:items-center sm:justify-between sm:text-left">
           <p>&copy; 2026 PizzaHub. All rights reserved.</p>
           <div className="mt-3 flex justify-center gap-6 sm:mt-0">
